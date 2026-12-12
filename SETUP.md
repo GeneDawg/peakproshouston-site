@@ -6,7 +6,7 @@ This site runs the same Peak 301 referral-partner automation as peakprosga.com (
 ## What happens on each assignment (once switched on)
 1. A signed-in partner submits the job form on /login.html (form `PeakProsTX-Assignment`; a copy still emails assignment@peakprosusa.com).
 2. In RooferCraft JobNimbus: the contractor is the job's main contact; a job is created in workflow
-   **Peak 301 Referral - HOU**, status **Assigned**. The homeowner is added as a related contact only when the contractor ticked the consent box.
+   **Peak 301 Referral**, status **Assigned**. The homeowner is added as a related contact only when the contractor ticked the consent box.
 3. **Measurement notice**: task "Measure roof - …" assigned to the labor user + email to Trevor.
 4. **Notice of work assignment**: task "Crew: work assignment - …" assigned to the labor user + email to Trevor.
 5. When the squares are on the Measurements tab (or the EagleView email arrives), the estimate is drafted
@@ -18,11 +18,11 @@ This site runs the same Peak 301 referral-partner automation as peakprosga.com (
 Sign-in without a valid partner session still creates the job, marked "CHECK -" with a placeholder contact, for the office to fix.
 
 ## JobNimbus (RooferCraft account) setup
-- Job workflow **Peak 301 Referral - HOU** with statuses: Assigned, Estimate Sent, Scheduled, Crew En Route, Delayed, Job Completed, Invoiced, Paid & Closed.
+- Job workflow **Peak 301 Referral** with statuses: Assigned, Estimate Sent, Scheduled, Crew En Route, Delayed, Job Completed, Invoiced, Paid & Closed.
 - Price list item **Peak 301 Roof Rejuvenation** (SQ) at the partner rate; optional Roof Wash and Shingle Tune Up items.
 - Estimate layout **Peak 301 Only** (Texas terms; see legal note below).
 - Job field **Homeowner Text Consent** (Yes/No).
-- Contractors: one contact per partner company (Type: Customer).
+- Contact workflow **Referral Partner** with stages: Prospect, Contacted, Call Booked, Approved, Onboarding, Active, Producing, Inactive. One contact per partner company.
 
 ## Netlify environment variables (Site configuration > Environment variables) — secrets never go in this repo
 | Variable | Value |

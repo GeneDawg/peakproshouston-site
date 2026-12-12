@@ -1,7 +1,7 @@
 // Turns a peakproshouston.com assignment (Netlify form "PeakProsTX-Assignment") into records in RooferCraft's JobNimbus:
 //   1. the contractor as the job's main contact (homeowner details live on the job; the homeowner becomes a
 //      Customer related contact ONLY when the contractor ticked the consent box on a signed-in submission)
-//   2. a "Peak 301 Referral - HOU" job (status Assigned) under the right contractor, with the form details filled in
+//   2. a "Peak 301 Referral" job (status Assigned) under the right contractor, with the form details filled in
 //   3. MEASUREMENT: a task for the labor force (Trevor for now) to get the roof measured (EagleView QuickSquares),
 //      plus an internal email notice to Trevor
 //   4. WORK ASSIGNMENT: a labor-force notice task with the job details, plus an internal email notice to Trevor
@@ -134,7 +134,7 @@ export async function createFromAssignment(a: Assignment, opts: { test?: boolean
     placeholder = await jnWrite("POST", "/contacts", {
       ...splitName(a.company || "Unmatched contractor"),
       display_name: `CHECK - ${clean(a.company) || "Unmatched contractor"} (set the real contractor as main contact)`,
-      record_type_name: "Customer",
+      record_type_name: SITE.partnerContactType,
       status_name: "New",
       description: "Placeholder: the assignment's contractor was not matched. Replace with the contractor's contact.",
       ...salesRep(),

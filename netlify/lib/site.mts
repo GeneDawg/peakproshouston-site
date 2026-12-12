@@ -4,7 +4,7 @@
 //
 // Netlify environment variables (Site configuration > Environment variables). Secrets never go in this repo.
 //   JOBNIMBUS_API_KEY       RooferCraft JobNimbus API key (Settings > API in the RooferCraft account)
-//   PORTAL_WORKFLOW         JobNimbus job workflow for these jobs (default "Peak 301 Referral - HOU")
+//   PORTAL_WORKFLOW         JobNimbus job workflow for these jobs (default "Peak 301 Referral", same as GDRR)
 //   PORTAL_USER_ADMIN       JobNimbus user id for office/review tasks (approve estimates, send invoices). Until the
 //                           Houston GM has a JobNimbus seat this can be Trevor's id.
 //   PORTAL_USER_LABOR       JobNimbus user id for the labor force (measurement + work-assignment tasks). Trevor for now.
@@ -22,7 +22,8 @@ export const SITE = {
   brand: "Peak 301 Pros Houston",
   operator: Netlify.env.get("PORTAL_APPLICATOR_NAME") || "RooferCraft",
   formName: "PeakProsTX-Assignment",
-  workflow: Netlify.env.get("PORTAL_WORKFLOW") || "Peak 301 Referral - HOU",
+  workflow: Netlify.env.get("PORTAL_WORKFLOW") || "Peak 301 Referral", // same name as GDRR so every operator account mirrors
+  partnerContactType: Netlify.env.get("PORTAL_PARTNER_CONTACT_TYPE") || "Referral Partner", // contact workflow for contractors
   timeZone: "America/Chicago",
 };
 
