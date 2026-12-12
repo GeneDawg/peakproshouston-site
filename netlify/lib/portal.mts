@@ -255,7 +255,7 @@ function cleanName(s: string): string {
 
 /**
  * Only Houston Peak 301 referral jobs belong in this portal: jobs in the RooferCraft JobNimbus workflow
- * SITE.workflow ("Peak 301 Referral - HOU"), or carrying a tag with that exact name.
+ * SITE.workflow ("Peak 301 Referral"), or carrying a tag with that exact name.
  * A referral lead source alone is not enough: partners may also refer regular RooferCraft roofing work.
  */
 export function isPeakJob(job: any): boolean {
