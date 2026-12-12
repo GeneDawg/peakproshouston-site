@@ -12,7 +12,7 @@ export const AGREEMENT_MODE: "acknowledge" | "sign" = "acknowledge";
 export const AGREEMENT_TITLE = "Referral Partner Master Service Agreement";
 
 // Contracting party in Texas. Change here if the legal entity name differs.
-export const CONTRACTOR = "RooferCraft";
+export const CONTRACTOR = "RooferCraft LLC";
 
 export type Section = { h: string; p?: string[]; list?: string[]; ol?: string[] };
 
@@ -92,7 +92,7 @@ export const SECTIONS: Section[] = [
     "Governing law: Texas, without regard to conflict-of-law rules.",
     "Entire agreement: this Agreement and each signed estimate are the whole deal. A signed estimate cannot override this Agreement unless it says so.",
     "Changes: only in writing, except pricing under Section 5. An updated version of this Agreement may be issued through the Dashboard; Partner is asked to review and accept it at its next sign-in.",
-    "Notices: by email to the addresses on file, effective when sent. RooferCraft: trevor@roofercraft.com, with a copy to Peak 301 Pros at gene@peak301pros.com.",
+    "Notices: by email to the addresses on file, effective when sent. RooferCraft LLC: trevor@roofercraft.com, with a copy to Peak 301 Pros at gene@peak301pros.com.",
     "Neither party may transfer this Agreement without the other's written consent.",
     "Electronic acknowledgements and signatures are valid. If a clause is unenforceable, the rest stays in force.",
   ] },

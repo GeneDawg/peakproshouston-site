@@ -95,7 +95,7 @@ export async function agreementPdf(company: string, ack: Ack | null): Promise<Ui
     if (line) flush();
     y -= opts.gap ?? 4;
   };
-  write("ROOFERCRAFT  |  ADMINISTERED BY PEAK 301 PROS", { f: bold, size: 9, color: rgb(0.78, 0.07, 0.15) });
+  write("ROOFERCRAFT LLC  |  ADMINISTERED BY PEAK 301 PROS", { f: bold, size: 9, color: rgb(0.78, 0.07, 0.15) });
   write(AGREEMENT_TITLE, { f: bold, size: 16, gap: 2 });
   write(`Version ${AGREEMENT_VERSION}  |  Partner: ${company}`, { size: 9, gap: 10, color: rgb(0.4, 0.4, 0.4) });
   for (const p of INTRO) write(p, { gap: 8 });
