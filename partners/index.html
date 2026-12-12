@@ -236,7 +236,7 @@ tbody tr:hover td{background:#fafcfa}
 .agree-card .lead{margin:0;color:#5d6068;text-align:center;font-size:14px}
 .agree-steps{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;font:500 12px var(--mono);color:var(--muted)}
 .agree-steps b{color:var(--red)}
-.terms{border:1px solid var(--line);border-radius:10px;background:var(--soft);max-height:46vh;overflow:auto;padding:16px 18px;font-size:14px;line-height:1.55}
+.terms{border:1px solid var(--line);border-radius:10px;background:var(--soft);max-height:60vh;overflow:auto;padding:16px 18px;font-size:14px;line-height:1.55}
 .terms h3{font:600 15px var(--display);margin:16px 0 6px}
 .terms h3:first-child{margin-top:0}
 .terms p{margin:0 0 8px}
@@ -295,14 +295,14 @@ tbody tr:hover td{background:#fafcfa}
       <h1 id="agreetitle">Referral Partner Master Service Agreement</h1>
       <p class="lead">One-time step before your dashboard and job form open. Please read the terms, then confirm below for <b id="agreeco">your company</b>.</p>
       <div class="terms" id="terms" tabindex="0" aria-label="Agreement terms"><p>Loading the agreement…</p></div>
-      <p class="scrollnote">Scroll to read the full agreement. You can download a copy any time from your dashboard.</p>
+      <p class="scrollnote" id="scrollnote"><b>Scroll to the end of the agreement to continue.</b> You can download a copy any time from your dashboard.</p>
       <div class="agree-form">
         <div class="full"><label for="ag-company">Company</label><input type="text" id="ag-company" readonly></div>
         <div><label for="ag-name">Your full name</label><input type="text" id="ag-name" autocomplete="name" required></div>
         <div><label for="ag-title">Your title</label><input type="text" id="ag-title" autocomplete="organization-title" placeholder="Owner, President…" required></div>
         <div class="full"><label for="ag-email">Email for notices</label><input type="email" id="ag-email" autocomplete="email" required></div>
       </div>
-      <label class="agree-check"><input type="checkbox" id="ag-ok"> <span>I have read the Referral Partner Master Service Agreement and I accept its terms on behalf of <b id="agreeco2">my company</b>. I am authorized to do so, and I agree that checking this box and typing my name is my electronic acknowledgement.</span></label>
+      <label class="agree-check" id="agree-check"><input type="checkbox" id="ag-ok" disabled> <span>I have read the Referral Partner Master Service Agreement and I accept its terms on behalf of <b id="agreeco2">my company</b>. I am authorized to do so, and I agree that checking this box and typing my name is my electronic acknowledgement.</span></label>
       <div class="err" id="agreeerr" hidden></div>
       <button class="btn primary" type="submit" id="agreebtn">Accept and open my dashboard &rarr;</button>
       <p class="gatehelp">Questions about the agreement? Email trevor@roofercraft.com or gene@peak301pros.com. <a href="#" id="agreeout">Sign out</a></p>
@@ -516,17 +516,31 @@ async function showAgreement(){
     if (!res.ok) throw new Error(a.error || "Could not load the agreement.");
     if (a.accepted){ session.agreement = { version: a.version, accepted: true }; save(); $("agree").hidden = true; return afterSignIn(); }
     $("agreetitle").textContent = a.title; $("terms").innerHTML = termsHtml(a); $("terms").scrollTop = 0;
-    $("ag-name").focus();
+    armReadGate();
+    $("terms").focus({ preventScroll: true });
   } catch (err) {
     $("terms").innerHTML = `<p>${esc(err.message)} Call ${PAY_PHONE} if this keeps happening.</p>`;
   }
+}
+// The accept box stays locked until the partner has scrolled to the end of the terms.
+function armReadGate(){
+  const t = $("terms"), ok = $("ag-ok"), note = $("scrollnote");
+  ok.checked = false; ok.disabled = true; $("agree-check").style.opacity = ".55";
+  const check = () => {
+    if (t.scrollTop + t.clientHeight >= t.scrollHeight - 24){
+      ok.disabled = false; $("agree-check").style.opacity = "1";
+      note.innerHTML = "Thanks for reading. You can download a copy any time from your dashboard.";
+      t.removeEventListener("scroll", check);
+    }
+  };
+  t.addEventListener("scroll", check); setTimeout(check, 50);
 }
 $("agreeout").addEventListener("click", e => { e.preventDefault(); signOut(); });
 $("agreeform").addEventListener("submit", async e => {
   e.preventDefault();
   const btn = $("agreebtn"), err = $("agreeerr");
   err.hidden = true;
-  if (!$("ag-ok").checked){ err.textContent = "Please check the box to accept the agreement."; err.hidden = false; return; }
+  if (!$("ag-ok").checked){ err.textContent = $("ag-ok").disabled ? "Please scroll through the full agreement first, then check the box." : "Please check the box to accept the agreement."; err.hidden = false; return; }
   btn.disabled = true; btn.textContent = "Saving…";
   try {
     const res = await fetch("/api/portal/agreement", { method:"POST", headers:{ "content-type":"application/json", authorization:"Bearer " + session.token },

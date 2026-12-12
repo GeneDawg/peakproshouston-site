@@ -7,7 +7,7 @@
 import { getStore } from "@netlify/blobs";
 import { HttpError, type Session } from "./portal.mts";
 
-export const AGREEMENT_VERSION = "2026-12-tx-roofercraft";
+export const AGREEMENT_VERSION = "2026-12-tx-roofercraft-r2";
 export const AGREEMENT_MODE: "acknowledge" | "sign" = "acknowledge";
 export const AGREEMENT_TITLE = "Referral Partner Master Service Agreement";
 
