@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<title>Partner Portal · Peak 301 Pros TX</title>
+<title>Partner Portal · Peak 301 Pros Houston</title>
 <link rel="icon" href="/assets/brand/peak301-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -152,7 +152,7 @@ tbody tr:hover td{background:color-mix(in srgb,var(--red) 4%,var(--surface))}
 .photos a{display:block;aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:var(--soft)}
 .photos a img{width:100%;height:100%;object-fit:cover;display:block}
 
-/* ---- Peak 301 Pros TX portal look (overrides) ---- */
+/* ---- Peak 301 Pros Houston portal look (overrides) ---- */
 body{-webkit-font-smoothing:antialiased}
 .btn{border-radius:999px;font-weight:600;padding:8px 16px}
 .btn.sm{padding:5px 12px}
@@ -200,6 +200,62 @@ tbody tr:hover td{background:#fafcfa}
 @media (max-width:720px){header.top .brand .tag{display:none} header.top img{height:34px} .band .actions{width:100%} .band .actions .btn{width:100%}}
 .gate-card .showcode{justify-content:flex-start;text-transform:none;letter-spacing:0;font-weight:500;color:var(--muted)}
 .gate-card .showcode input{width:auto;padding:0;border-radius:4px;accent-color:var(--green)}
+
+/* partner rewards (quarterly, by squares sprayed) */
+.rw{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;margin-block:0 22px}
+.rw-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px 16px;flex-wrap:wrap}
+.rw-eye{font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.rw-main{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:8px}
+.rw-sq{font:600 34px/1 var(--display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.rw-sq small{font:500 14px var(--body);color:var(--muted);letter-spacing:0}
+.rw-tier{display:inline-block;font:700 12px var(--body);letter-spacing:.08em;text-transform:uppercase;padding:4px 12px;border-radius:999px;background:var(--soft);color:var(--ink);white-space:nowrap}
+.rw-tier.t1{background:#e6e9ec;color:#3d4852}.rw-tier.t2{background:#fbeec4;color:#7a5600}.rw-tier.t3{background:var(--ink);color:#fff}
+.rw-bar{position:relative;height:14px;border-radius:999px;background:var(--soft);margin-top:14px;overflow:hidden}
+.rw-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--green),var(--leaf));min-width:4px}
+.rw-tick{position:absolute;top:0;bottom:0;width:2px;background:var(--surface)}
+.rw-next{margin:10px 0 0;font-weight:600}
+.rw-note{margin:4px 0 0;font-size:13px;color:var(--muted)}
+.rw-credit{margin-top:12px;background:var(--ok-bg);color:var(--ok);border-radius:10px;padding:10px 12px;font-size:14px;font-weight:600}
+.rw-ladder{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
+.rw-step{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13px;color:var(--muted)}
+.rw-step b{display:block;color:var(--ink);font-size:14px}
+.rw-step .r{display:block;font:500 12px var(--mono);margin-bottom:2px}
+.rw-step.on{border-color:var(--green);box-shadow:inset 0 0 0 1px var(--green);background:var(--ok-bg)}
+.rw-fine{margin:12px 0 0;font-size:12px;color:var(--muted)}
+.rw-board{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}
+.rw-board th{text-align:left;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line)}
+.rw-board td{padding:8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.rw-board .n{text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:720px){.rw-ladder{grid-template-columns:repeat(2,minmax(0,1fr))}.rw-sq{font-size:30px}.rw-board .opt{display:none}}
+/* agreement (first sign-in) */
+.agree{min-height:100%;background:var(--band);padding:32px 0 48px}
+.agree-card{background:#fff;color:#111214;width:min(760px,calc(100% - 32px));margin:0 auto;border-radius:12px;overflow:hidden;border-top:6px solid var(--red)}
+.agree-card .in{padding:26px 24px;display:flex;flex-direction:column;gap:14px}
+.agree-card img{height:56px;width:auto;align-self:center}
+.agree-card h1{font:600 clamp(24px,4vw,32px)/1.1 var(--display);letter-spacing:-.02em;margin:0;text-align:center}
+.agree-card .lead{margin:0;color:#5d6068;text-align:center;font-size:14px}
+.agree-steps{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;font:500 12px var(--mono);color:var(--muted)}
+.agree-steps b{color:var(--red)}
+.terms{border:1px solid var(--line);border-radius:10px;background:var(--soft);max-height:46vh;overflow:auto;padding:16px 18px;font-size:14px;line-height:1.55}
+.terms h3{font:600 15px var(--display);margin:16px 0 6px}
+.terms h3:first-child{margin-top:0}
+.terms p{margin:0 0 8px}
+.terms ul,.terms ol{margin:0 0 8px;padding-left:20px}
+.terms li{margin-bottom:4px}
+.scrollnote{font-size:12px;color:var(--muted);text-align:center;margin:-6px 0 0}
+.agree-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.agree-form .full{grid-column:1/-1}
+.agree-form label{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5d6068;margin-bottom:4px}
+.agree-form input[type=text],.agree-form input[type=email]{font:500 16px var(--body);padding:11px 12px;border:2px solid #cfd0d4;border-radius:8px;width:100%;background:#fff;color:#111214}
+.agree-form input[readonly]{background:#f4f4f5;color:#5d6068}
+.agree-check{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.45;background:#fff8f8;border:1px solid #f3c9cc;border-radius:8px;padding:12px}
+.agree-check input{width:20px;height:20px;margin-top:1px;flex:none;accent-color:var(--red)}
+.agree-card .err{color:#b31a25;font-weight:600;font-size:14px;text-align:center}
+.agree-card .btn.primary{padding:13px 18px;font-size:16px}
+.agreeline{font:500 12px var(--mono);color:#bfc1c7;margin-top:4px}
+.agreeline a{color:#fff;text-decoration:underline;cursor:pointer}
+.agreeline .no{color:#ffb4b8}
+@media (max-width:600px){.agree-form{grid-template-columns:1fr}}
 </style>
 <link rel="manifest" href="/partners/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
@@ -214,8 +270,8 @@ tbody tr:hover td{background:#fafcfa}
 <section class="gate" id="gate">
   <form class="gate-card" id="gateform" autocomplete="off">
     <div class="in">
-      <img src="/assets/brand/peak301pros-logo.png" alt="Peak 301 Pros TX">
-      <div class="kicker">Peak 301 Pros TX · Partner Portal</div>
+      <img src="/assets/brand/peak301pros-logo.png" alt="Peak 301 Pros Houston">
+      <div class="kicker">Peak 301 Pros Houston · Partner Portal</div>
       <h1 id="gatetitle">Sign in to your dashboard</h1>
       <p>Enter your company's private access code to see your jobs, photos, invoices and warranties. You'll only ever see your own company's jobs.</p>
       <div>
@@ -231,10 +287,33 @@ tbody tr:hover td{background:#fafcfa}
   </form>
 </section>
 
+<section class="agree" id="agree" hidden>
+  <form class="agree-card" id="agreeform" autocomplete="on">
+    <div class="in">
+      <img src="/assets/brand/peak301pros-logo.png" alt="Peak 301 Pros Houston">
+      <div class="agree-steps"><span>1 · Sign in ✓</span><span><b>2 · Partner agreement</b></span><span>3 · Your dashboard</span></div>
+      <h1 id="agreetitle">Referral Partner Master Service Agreement</h1>
+      <p class="lead">One-time step before your dashboard and job form open. Please read the terms, then confirm below for <b id="agreeco">your company</b>.</p>
+      <div class="terms" id="terms" tabindex="0" aria-label="Agreement terms"><p>Loading the agreement…</p></div>
+      <p class="scrollnote">Scroll to read the full agreement. You can download a copy any time from your dashboard.</p>
+      <div class="agree-form">
+        <div class="full"><label for="ag-company">Company</label><input type="text" id="ag-company" readonly></div>
+        <div><label for="ag-name">Your full name</label><input type="text" id="ag-name" autocomplete="name" required></div>
+        <div><label for="ag-title">Your title</label><input type="text" id="ag-title" autocomplete="organization-title" placeholder="Owner, President…" required></div>
+        <div class="full"><label for="ag-email">Email for notices</label><input type="email" id="ag-email" autocomplete="email" required></div>
+      </div>
+      <label class="agree-check"><input type="checkbox" id="ag-ok"> <span>I have read the Referral Partner Master Service Agreement and I accept its terms on behalf of <b id="agreeco2">my company</b>. I am authorized to do so, and I agree that checking this box and typing my name is my electronic acknowledgement.</span></label>
+      <div class="err" id="agreeerr" hidden></div>
+      <button class="btn primary" type="submit" id="agreebtn">Accept and open my dashboard &rarr;</button>
+      <p class="gatehelp">Questions about the agreement? Call 404-323-1869 or email gene@peak301pros.com. <a href="#" id="agreeout">Sign out</a></p>
+    </div>
+  </form>
+</section>
+
 <div id="app" hidden>
 <header class="top">
   <div class="wrap">
-    <div class="brand"><img src="/assets/brand/peak301pros-logo.png" alt="Peak 301 Pros TX"><span class="tag">Partner Portal</span></div>
+    <div class="brand"><img src="/assets/brand/peak301pros-logo.png" alt="Peak 301 Pros Houston"><span class="tag">Partner Portal</span></div>
     <div class="hdr-right">
       <span id="adminbadge" class="adminbadge" hidden>Admin</span>
       <span>Signed in as <span class="who" id="who">Partner</span></span>
@@ -246,15 +325,17 @@ tbody tr:hover td{background:#fafcfa}
 <section class="band">
   <div class="wrap">
     <div>
-      <div class="eyebrow">Referral Partner Portal · Peak 301 Pros Texas</div>
+      <div class="eyebrow">Referral Partner Portal · Serviced by Peak 301 Pros</div>
       <h1 id="pname">Partner</h1>
       <div class="acct" id="acct"></div>
+      <div class="agreeline" id="agreeline"></div>
     </div>
     <div class="actions">
       <div id="switchwrap" hidden>
         <label for="partner">View contractor</label>
         <select id="partner"></select>
       </div>
+      <a class="btn big" href="/partners/mix-calculator.html">Peak 301 Mix Calculator</a>
       <a class="btn primary big" href="/login.html">+ Submit a new job</a>
     </div>
   </div>
@@ -266,6 +347,7 @@ tbody tr:hover td{background:#fafcfa}
     <button class="tab" role="tab" id="tab-inv" aria-selected="false" type="button">Invoices</button>
   </div>
   <div class="stats" id="stats"></div>
+  <section class="rw" id="rewards" aria-label="Partner Rewards" hidden></section>
   <section id="view-jobs">
 
   <div class="toolbar">
@@ -283,9 +365,9 @@ tbody tr:hover td{background:#fafcfa}
         <th>Homeowner<small>Property</small></th>
         <th>Date of Assignment<small>via peakproshouston.com</small></th>
         <th>Date of Fulfillment<small>Peak 301 applied</small></th>
-        <th>Details</th>
+        <th>Photos</th>
         <th>Invoice<small>Paid / Outstanding</small></th>
-        <th>Payment</th>
+        <th>Invoice PDF &amp; Payment</th>
         <th>Peak 301 Warranty<small>Released when paid</small></th>
       </tr></thead>
       <tbody id="rows"><tr><td colspan="8" class="loading">Loading your jobs…</td></tr></tbody>
@@ -304,7 +386,7 @@ tbody tr:hover td{background:#fafcfa}
           <th>Sent</th>
           <th>Amount</th>
           <th>Status</th>
-          <th>Payment</th>
+          <th>Invoice PDF &amp; Payment</th>
         </tr></thead>
         <tbody id="invrows"></tbody>
       </table>
@@ -379,7 +461,7 @@ $("gateform").addEventListener("submit", async e => {
     const res = await fetch("/api/portal/login", { method:"POST", headers:{"content-type":"application/json"}, body: JSON.stringify({ code }) });
     const body = await res.json();
     if (!res.ok) throw new Error(body.error || "Sign-in failed.");
-    session = body; save(); $("code").value = ""; if (new URLSearchParams(location.search).get("next") === "submit") { location.replace("/login.html"); return; } startApp();
+    session = body; save(); $("code").value = ""; afterSignIn();
   } catch (err) {
     $("err").textContent = err.message; $("err").hidden = false;
   } finally {
@@ -388,6 +470,7 @@ $("gateform").addEventListener("submit", async e => {
 });
 
 function signOut(){
+  $("agree").hidden = true;
   session = null; try{ sessionStorage.removeItem("p3p_portal"); }catch(e){}
   jobs = []; filter = "all"; resetChips();
   $("app").hidden = true; $("gate").hidden = false; $("code").focus();
@@ -407,7 +490,94 @@ setInterval(() => {
 }, 60 * 1000);
 
 const sel = $("partner");
+const nextSubmit = () => new URLSearchParams(location.search).get("next") === "submit";
+const needsAgreement = () => session && session.role === "partner" && !(session.agreement && session.agreement.accepted);
+function afterSignIn(){
+  if (needsAgreement()) return showAgreement();
+  if (nextSubmit()) { location.replace("/login.html"); return; }
+  startApp();
+}
+
+/* ---------- partner agreement (first sign-in, and again when a new version is issued) ---------- */
+function termsHtml(a){
+  const li = xs => xs.map(t=>`<li>${esc(t)}</li>`).join("");
+  return (a.intro||[]).map(p=>`<p>${esc(p)}</p>`).join("") + (a.sections||[]).map(sec =>
+    `<h3>${esc(sec.h)}</h3>` + (sec.p||[]).map(p=>`<p>${esc(p)}</p>`).join("") +
+    (sec.list?`<ul>${li(sec.list)}</ul>`:"") + (sec.ol?`<ol>${li(sec.ol)}</ol>`:"")).join("");
+}
+async function showAgreement(){
+  $("gate").hidden = true; $("app").hidden = true; $("agree").hidden = false; window.scrollTo(0,0);
+  $("agreeerr").hidden = true;
+  const co = (session.accounts[0] && session.accounts[0].name) || "your company";
+  $("agreeco").textContent = co; $("agreeco2").textContent = co; $("ag-company").value = co;
+  try {
+    const res = await api("/api/portal/agreement");
+    const a = await res.json();
+    if (!res.ok) throw new Error(a.error || "Could not load the agreement.");
+    if (a.accepted){ session.agreement = { version: a.version, accepted: true }; save(); $("agree").hidden = true; return afterSignIn(); }
+    $("agreetitle").textContent = a.title; $("terms").innerHTML = termsHtml(a); $("terms").scrollTop = 0;
+    $("ag-name").focus();
+  } catch (err) {
+    $("terms").innerHTML = `<p>${esc(err.message)} Call ${PAY_PHONE} if this keeps happening.</p>`;
+  }
+}
+$("agreeout").addEventListener("click", e => { e.preventDefault(); signOut(); });
+$("agreeform").addEventListener("submit", async e => {
+  e.preventDefault();
+  const btn = $("agreebtn"), err = $("agreeerr");
+  err.hidden = true;
+  if (!$("ag-ok").checked){ err.textContent = "Please check the box to accept the agreement."; err.hidden = false; return; }
+  btn.disabled = true; btn.textContent = "Saving…";
+  try {
+    const res = await fetch("/api/portal/agreement", { method:"POST", headers:{ "content-type":"application/json", authorization:"Bearer " + session.token },
+      body: JSON.stringify({ name: $("ag-name").value, title: $("ag-title").value, email: $("ag-email").value, agree: true }) });
+    if (res.status === 401){ signOut(); throw new Error("Please sign in again."); }
+    const body = await res.json();
+    if (!res.ok) throw new Error(body.error || "Could not save. Please try again.");
+    session.agreement = { version: body.ack.version, accepted: true, at: body.ack.at, by: body.ack.name }; save();
+    $("agree").hidden = true; toast("Thank you. Your agreement is on file.");
+    afterSignIn();
+  } catch (x) { err.textContent = x.message; err.hidden = false; }
+  finally { btn.disabled = false; btn.textContent = "Accept and open my dashboard \u2192"; }
+});
+
+async function openAgreementPdf(account){
+  const w = window.open("", "_blank");
+  try {
+    const res = await api("/api/portal/agreement?pdf=1" + (account ? "&account=" + encodeURIComponent(account) : ""));
+    if (!res.ok){ const b = await res.json().catch(()=>({})); throw new Error(b.error || "Could not open the agreement."); }
+    const url = URL.createObjectURL(await res.blob());
+    if (w) w.location.href = url; else window.location.href = url;
+  } catch (err) { if (w) w.close(); toast(err.message); }
+}
+let agreeStatus = null; // staff view: acceptance per partner
+async function loadAgreeStatus(){
+  try { const r = await api("/api/portal/agreement?status=all"); if (r.ok){ agreeStatus = await r.json(); renderAgreeLine(); } } catch(e){}
+}
+function renderAgreeLine(){
+  const el = $("agreeline"); if (!el || !session) return;
+  const day = s => s ? new Date(s).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"}) : "";
+  if (session.role === "partner"){
+    el.innerHTML = `Partner agreement on file · <a data-agpdf="">View / download</a>`;
+    return;
+  }
+  if (!agreeStatus){ el.textContent = ""; return; }
+  if (current === "all"){
+    const n = agreeStatus.partners.filter(p=>p.accepted).length;
+    el.innerHTML = `Partner agreements: ${n} of ${agreeStatus.partners.length} accepted` + agreeStatus.partners.filter(p=>!p.accepted).map(p=>` · <span class="no">${esc(p.name)}: not yet</span>`).join("");
+    return;
+  }
+  const p = agreeStatus.partners.find(x=>x.account===current);
+  const jn = p && !p.jobnimbusLinked ? ` · <span class="no">JobNimbus contact not linked</span>` : "";
+  el.innerHTML = (p && p.accepted
+    ? `Agreement accepted ${esc(day(p.at))} by ${esc(p.by)}${p.title?", "+esc(p.title):""} · <a data-agpdf="${esc(current)}">View record</a>`
+    : `<span class="no">Agreement not accepted yet</span> (asked at their next sign-in)`) + jn;
+}
+$("agreeline").addEventListener("click", e => { const a = e.target.closest("[data-agpdf]"); if (a){ e.preventDefault(); openAgreementPdf(a.dataset.agpdf); } });
+
 function startApp(){
+  if (needsAgreement()) return showAgreement();
+  $("agree").hidden = true;
   $("gate").hidden = true; $("app").hidden = false; window.scrollTo(0,0);
   const admin = session.role !== "partner";
   $("adminbadge").hidden = !admin; $("switchwrap").hidden = !admin;
@@ -415,9 +585,10 @@ function startApp(){
     sel.innerHTML = '<option value="all">All contractors</option>' + session.accounts.map(a=>`<option value="${esc(a.key)}">${esc(a.name)} (${esc(a.prefix)})</option>`).join("");
     current = "all"; sel.value = "all";
   } else current = session.accounts[0].key;
+  if (admin) loadAgreeStatus();
   load();
 }
-sel.addEventListener("change", () => { current = sel.value; render(); });
+sel.addEventListener("change", () => { current = sel.value; render(); renderAgreeLine(); });
 function resetChips(){ document.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed", x.dataset.f==="all")); }
 document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{
   filter=b.dataset.f; document.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===b)); render();
@@ -425,12 +596,14 @@ document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{
 
 async function load(){
   $("loaderr").hidden = true;
-  $("rows").innerHTML = '<tr><td colspan="8" class="loading">Loading your jobs…</td></tr>';
+  $("rows").innerHTML = '<tr><td colspan="8" class="loading">Loading your jobs from JobNimbus…</td></tr>';
   try {
     const res = await api("/api/portal/jobs?account=all");
     const body = await res.json();
+    if (res.status === 403 && body.error === "AGREEMENT_REQUIRED"){ if (session.agreement) session.agreement.accepted = false; save(); return showAgreement(); }
     if (!res.ok) throw new Error(body.error || "Could not load jobs.");
     jobs = body.jobs || [];
+    rewards = body.rewards || null;
     $("updated").textContent = "Updated " + new Date(body.updated).toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"});
     render();
   } catch (err) {
@@ -452,14 +625,47 @@ $("tab-inv").addEventListener("click",()=>setView("inv"));
 
 /* ---------- render ---------- */
 const LOCK = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
-function acct(key){ return session.accounts.find(a=>a.key===key) || (key==="unassigned" ? {name:"Needs review",prefix:"?"} : {name:key,prefix:"?"}); }
+function acct(key){ return session.accounts.find(a=>a.key===key) || {name:key,prefix:"?"}; }
+
+/* ---------- partner rewards ----------
+   The standings come from the server (netlify/lib/rewards.mts), the same place invoices get their credit from. */
+let rewards = null;
+const tierPill = i => `<span class="rw-tier t${i}">${esc(rewards.tiers[i].n)}</span>`;
+function renderRewards(all){
+  const el = $("rewards"), R = rewards;
+  if (!R || (!all && !R.accounts[current])){ el.hidden = true; return; }
+  const T = R.tiers, left = R.quarter.daysLeft;
+  const head = `<div class="rw-top"><span class="rw-eye">Partner Rewards · ${esc(R.quarter.label)}</span><span class="rw-eye">Ends ${fmtD(R.quarter.end)} · ${left} day${left===1?"":"s"} left</span></div>`;
+  const fine = `<p class="rw-fine">Squares count in the quarter the roof is sprayed, once that invoice is paid (within ${R.lockDays} days after the quarter ends). Only Peak 301 squares count; complimentary jobs do not. The tier you finish a quarter in sets your per-square credit on the next quarter's Peak 301 invoices. Credits have no cash value. Tiers reset each quarter.</p>`;
+  if (all){
+    const rows = session.accounts.map(a => ({ a, r: R.accounts[a.key] })).filter(x => x.r).sort((x,y)=>y.r.counted-x.r.counted || y.r.pending-x.r.pending);
+    const tot = Math.round(rows.reduce((s,x)=>s+x.r.counted,0)*100)/100;
+    el.innerHTML = head + `<div class="rw-main"><span class="rw-sq">${tot} <small>paid squares this quarter, all contractors</small></span></div>
+      <table class="rw-board"><thead><tr><th>Contractor</th><th>Tier</th><th class="n">Paid sq</th><th class="n opt">Awaiting payment</th><th class="n opt">To next tier</th><th class="n opt">Credit now</th></tr></thead><tbody>${rows.map(({a,r})=>
+        `<tr><td><b>${esc(a.name)}</b></td><td>${tierPill(r.tier)}</td><td class="n">${r.counted}</td><td class="n opt">${r.pending||"—"}</td><td class="n opt">${r.next ? r.next.need+" to "+esc(T[r.next.tier].n) : "Top tier"}</td><td class="n opt">${r.credit ? "$"+r.credit.rate+"/sq" : "—"}</td></tr>`
+      ).join("")}</tbody></table>` + fine;
+    el.hidden = false; return;
+  }
+  const r = R.accounts[current], top = T[T.length-1].min, pct = Math.min(100, r.counted/top*100);
+  el.innerHTML = head + `
+    <div class="rw-main"><span class="rw-sq">${r.counted} <small>squares this quarter</small></span>${tierPill(r.tier)}</div>
+    <div class="rw-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${top}" aria-valuenow="${Math.min(top,r.counted)}" aria-label="Progress toward ${esc(T[T.length-1].n)}">
+      <div class="rw-fill" style="width:${pct}%"></div>${T.slice(1,-1).map(x=>`<span class="rw-tick" style="left:${x.min/top*100}%"></span>`).join("")}
+    </div>
+    <p class="rw-next">${r.next ? `${r.next.need} more squares to reach ${esc(T[r.next.tier].n)} (${esc(T[r.next.tier].perk)}).` : `You reached ${esc(T[r.tier].n)}, the top tier. ${esc(T[r.tier].perk)}.`}</p>
+    ${r.pending ? `<p class="rw-note">Plus ${r.pending} sq sprayed this quarter that will count once the invoice is paid.</p>` : ""}
+    ${r.credit ? `<div class="rw-credit">You finished ${esc(r.credit.quarter)} at ${esc(r.credit.tier)}: $${r.credit.rate}/sq comes off this quarter's invoices automatically.</div>` : ""}
+    <div class="rw-ladder">${T.map((x,k)=>`<div class="rw-step${k===r.tier?" on":""}"><span class="r">${x.min}${T[k+1]?"–"+(T[k+1].min-1):"+"} sq</span><b>${esc(x.n)}</b>${esc(x.perk)}</div>`).join("")}</div>` + fine;
+  el.hidden = false;
+}
 
 function render(){
   const all = current === "all";
   const a = all ? null : acct(current);
   $("pname").textContent = all ? "All Contractors" : a.name;
-  $("who").textContent = session.role === "viewer" ? "National (view only)" : session.role === "admin" ? "Peak Pros TX Admin" : (session.accounts[0].contact || session.accounts[0].name);
+  $("who").textContent = session.role === "admin" ? "Peak 301 Pros Houston" : (session.accounts[0].contact || session.accounts[0].name);
   $("acct").textContent = all ? `${session.accounts.length} referral partners` : `Account code ${a.prefix}`;
+  renderAgreeLine();
   $("h-partner").hidden = !all;
   const js = all ? jobs : jobs.filter(j=>j.account===current);
   const due = js.filter(j=>j.invoice && !j.invoice.isPaid && !j.invoice.processing), paid = js.filter(j=>j.invoice && (j.invoice.isPaid || j.invoice.processing)), toinv = js.filter(j=>!j.invoice);
@@ -468,7 +674,7 @@ function render(){
   $("stats").innerHTML = `
     <div class="stat due"><div class="k">Outstanding</div><div class="v num">${money(dueAmt)}</div><div class="s">${due.length} invoice${due.length===1?"":"s"}${due.length?" · oldest "+oldest+" days":""}</div></div>
     <div class="stat"><div class="k">Paid</div><div class="v num">${money(paidAmt)}</div><div class="s">${paid.length} invoice${paid.length===1?"":"s"}</div></div>
-    <div class="stat"><div class="k">Jobs fulfilled</div><div class="v num">${js.filter(j=>j.fulfilled).length}</div><div class="s">of ${js.length} assigned</div></div>
+    <div class="stat"><div class="k">Jobs fulfilled</div><div class="v num">${js.filter(j=>j.fulfilled).length}</div><div class="s">of ${js.length} assigned${(()=>{const q=js.filter(j=>j.fulfilled).reduce((a,j)=>a+(j.squares||0),0);return q?" · "+Math.round(q*100)/100+" sq done":"";})()}</div></div>
     <div class="stat"><div class="k">Not yet invoiced</div><div class="v num">${toinv.length}</div><div class="s">invoice coming soon</div></div>`;
   viewJobs = js.filter(j=> filter==="all" || status(j).k===filter).sort((x,y)=>(y.fulfilled||y.assigned||"").localeCompare(x.fulfilled||x.assigned||""));
   $("rows").innerHTML = viewJobs.length ? viewJobs.map((j,i)=>{
@@ -476,16 +682,17 @@ function render(){
     const ac = acct(j.account);
     return `<tr>
       ${all?`<td><span class="lbl">Contractor</span><span class="pill p-info">${esc(ac.prefix)}</span> ${esc(ac.name)}</td>`:""}
-      <td class="who-cell"><span class="lbl">Homeowner</span><b>${esc(j.owner)}</b><span>${esc(j.address || ("Job #" + j.number))}</span></td>
+      <td class="who-cell"><span class="lbl">Homeowner</span><b>${esc(j.owner)}</b><span>${esc(j.address || ("Job #" + j.number))}${j.squares?" · "+j.squares+" sq":""}</span></td>
       <td class="date"><span class="lbl">Date of Assignment</span>${fmtD(j.assigned) || '<span class="muted">—</span>'}</td>
       <td class="date"><span class="lbl">Date of Fulfillment</span>${fmtD(j.fulfilled) || '<span class="muted">Not yet</span>'}${j.fulfilled?`<small>${daysSince(j.fulfilled)} days ago</small>`:""}</td>
-      <td><span class="lbl">Details</span><button class="btn sm" type="button" data-det="${i}">View</button></td>
+      <td><span class="lbl">Photos</span>${j.files.photos.length ? `<div class="thumbs"><button class="btn sm" type="button" data-photos="${i}">View ${j.files.photos.length}</button></div>` : `<span class="muted">${j.fulfilled ? "Not posted yet" : "After service"}</span>`}</td>
       <td class="c-inv"><span class="lbl">Invoice</span>${inv ? `<div class="inv"><span class="pill ${s.c}">${s.t}${s.k==="due"&&inv.date?" · "+daysSince(inv.date)+" days":""}</span>
         <span class="meta">${inv.numbers.length?"#"+esc(inv.numbers.join(", #"))+" · ":""}${inv.total>0?money(inv.total):"Complimentary"}${inv.date?" · sent "+fmtD(inv.date):""}${s.k==="due"&&inv.paid>0?" · "+money(inv.due)+" left":""}${inv.paidDate?" · paid "+fmtD(inv.paidDate):""}</span></div>` : `<span class="pill ${s.c}">${s.t}</span>`}</td>
-      <td class="c-act"><span class="lbl">Payment</span>${inv ? `<div class="acts">${inv.isPaid ? `<span class="pill p-paid">${inv.total>0?"Paid in full":"No charge"}</span>` : `<button class="btn sm primary" type="button" data-pay="${i}">Pay invoice</button>`}</div>` : '<span class="muted">Available once invoiced</span>'}${session.role==="admin"?`<div class="acts"><button class="btn sm" type="button" data-edit="${i}">Update job</button></div>`:""}</td>
+      <td class="c-act"><span class="lbl">Invoice PDF &amp; Payment</span>${inv ? `<div class="acts">${j.files.invoices.length?`<button class="btn sm" type="button" data-pdf="${i}">Invoice PDF</button>`:""}${inv.isPaid ? `<span class="pill p-paid">${inv.total>0?"Paid in full":"No charge"}</span>` : inv.processing ? `<span class="pill p-wait">Payment received</span>` : `<button class="btn sm primary" type="button" data-pay="${i}">Pay invoice</button>`}</div>` : (session.role==="admin" ? '<span class="muted">Estimate in JobNimbus (Peak 301 Only layout); invoice follows at Job Completed</span>' : '<span class="muted">Available once invoiced</span>')}</td>
       <td class="c-war"><span class="lbl">Peak 301 Warranty</span>${inv && inv.processing ? `<span class="lock">${LOCK}Unlocks when payment clears${inv.clearsOn?" (about "+fmtD(inv.clearsOn)+")":""}</span>` : inv && inv.isPaid ? `<button class="btn sm ok" type="button" data-war="${i}">Download warranty</button>${j.fulfilled?`<div class="inv"><span class="meta">6 yrs · through ${fmtD(addYears(j.fulfilled,6))}</span></div>`:""}` : `<span class="lock">${LOCK}${inv ? "Unlocks when invoice is paid" : "Issued after payment"}</span>`}</td>
     </tr>`;}).join("") : `<tr><td colspan="8" class="empty">${jobs.length ? "No jobs match this filter." : "No jobs yet. Jobs you assign through peakproshouston.com will appear here."}</td></tr>`;
   renderInvoices(js, all);
+  renderRewards(all);
 }
 
 let invJobs = [];
@@ -501,7 +708,7 @@ function renderInvoices(js, all){
       <td class="date"><span class="lbl">Sent</span>${fmtD(inv.date)||"—"}</td>
       <td class="num"><span class="lbl">Amount</span>${inv.total>0?money(inv.total):"Complimentary"}${!inv.isPaid&&inv.paid>0?`<div class="inv"><span class="meta">${money(inv.due)} left</span></div>`:""}</td>
       <td><span class="lbl">Status</span><span class="pill ${s.c}">${s.t}${s.k==="due"&&inv.date?" · "+daysSince(inv.date)+" days":""}</span>${inv.paidDate?`<div class="inv"><span class="meta">Paid ${fmtD(inv.paidDate)}</span></div>`:""}</td>
-      <td class="c-act"><span class="lbl">Payment</span><div class="acts">${inv.isPaid?'<span class="muted">Paid</span>':`<button class="btn sm primary" type="button" data-ipay="${i}">Pay invoice</button>`}</div></td>
+      <td class="c-act"><span class="lbl">Invoice PDF &amp; Payment</span><div class="acts">${j.files.invoices.length?`<button class="btn sm" type="button" data-ipdf="${i}">Invoice PDF</button>`:'<span class="muted">PDF not posted yet</span>'}${inv.isPaid||inv.processing?"":`<button class="btn sm primary" type="button" data-ipay="${i}">Pay invoice</button>`}</div></td>
     </tr>`;}).join("") : `<tr><td colspan="7" class="empty">No invoices yet.</td></tr>`;
 }
 
@@ -512,47 +719,73 @@ $("mclose").addEventListener("click",closeModal);
 $("scrim").addEventListener("click",e=>{ if(e.target.id==="scrim") closeModal(); });
 document.addEventListener("keydown",e=>{ if(e.key==="Escape" && !$("scrim").hidden) closeModal(); });
 
+async function openFile(j, file, btn){
+  const w = window.open("", "_blank");
+  const label = btn ? btn.textContent : ""; if (btn){ btn.disabled = true; btn.textContent = "Opening…"; }
+  try {
+    const res = await api(`/api/portal/file?job=${encodeURIComponent(j.jnid)}&file=${encodeURIComponent(file.id)}`);
+    const body = await res.json();
+    if (!res.ok) throw new Error(body.error || "Could not open the file.");
+    if (w) w.location.href = body.url; else window.location.href = body.url;
+  } catch (err) { if (w) w.close(); toast(err.message); }
+  finally { if (btn){ btn.disabled = false; btn.textContent = label; } }
+}
 function payModal(j){
   openModal("Pay invoice · " + j.owner, `<div class="invdoc">
     <div class="row"><span>Invoice</span><span>${j.invoice.numbers.length?"#"+esc(j.invoice.numbers.join(", #")):"—"}</span></div>
     <div class="row"><span>Sent</span><span>${fmtD(j.invoice.date)||"—"}</span></div>
     <div class="row tot"><span>Amount due</span><span>${money(j.invoice.due)}</span></div></div>
-    <p class="note">Call <b>${PAY_PHONE}</b> or follow the payment instructions on your invoice. Your Peak 301 warranty unlocks here as soon as the payment is recorded.</p>`);
+    ${j.files.invoices.length?`<button class="btn primary" type="button" id="paypdf">Open invoice to pay</button>`:""}
+    <p class="note">Pay with the <b>Pay Now</b> link on the invoice, or call <b>${PAY_PHONE}</b> to pay by phone. Your Peak 301 warranty unlocks here as soon as the payment posts.</p>`);
+  const b = $("paypdf"); if (b) b.addEventListener("click", ()=>openFile(j, j.files.invoices[0], b));
 }
-function detailsModal(j){
-  openModal("Job · " + j.owner, `<div class="invdoc"><div class="row"><span>Job</span><span>#${esc(j.number)}</span></div>
-    <div class="row"><span>Property</span><span>${esc(j.address)}</span></div></div>
-    <p class="note" style="white-space:pre-line">${esc(j.details || "No details on file.")}</p>`);
+async function photoModal(j){
+  openModal("Photos · " + j.owner, `<div class="photos" id="ph">${j.files.photos.map((p,k)=>`<a href="#" data-k="${k}" aria-label="Open photo ${k+1}"><img alt="Job photo ${k+1}" id="ph${k}"></a>`).join("")}</div>
+    ${j.files.reports.length?`<button class="btn" type="button" id="phrep">Open photo report (PDF)</button>`:""}
+    <p class="note">${j.files.photos.length} photos from ${esc(j.address)}. Tap a photo to open it full size.</p>`);
+  const r = $("phrep"); if (r) r.addEventListener("click", ()=>openFile(j, j.files.reports[0], r));
+  $("ph").addEventListener("click", e=>{ const a=e.target.closest("a[data-k]"); if(!a) return; e.preventDefault(); openFile(j, j.files.photos[+a.dataset.k]); });
+  // Load thumbnails a few at a time.
+  const list = j.files.photos.map((p,k)=>[p,k]);
+  async function worker(){ while(list.length && !$("scrim").hidden){ const [p,k]=list.shift(); try{ const res=await api(`/api/portal/file?job=${encodeURIComponent(j.jnid)}&file=${encodeURIComponent(p.id)}`); const b=await res.json(); const img=$("ph"+k); if(res.ok && img) img.src=b.url; }catch(e){} } }
+  await Promise.all([worker(),worker(),worker(),worker()]);
 }
 
-function editModal(j){
-  const inv = j.invoice || {};
-  const opts = ['<option value="unassigned">Needs review</option>'].concat(session.accounts.map(a=>`<option value="${esc(a.key)}"${a.key===j.account?" selected":""}>${esc(a.name)}</option>`)).join("");
-  const fld = (id,label,val,type="text",extra="") => `<label for="${id}" class="note">${label}</label><input id="${id}" type="${type}" value="${esc(val??"")}" ${extra} style="font:600 16px var(--body);padding:10px;border:2px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);width:100%;margin-bottom:8px">`;
-  openModal("Update job · " + j.owner, `<form id="editform" class="invdoc">
+function billModal(j){
+  openModal("Estimate · " + j.owner, `<form id="billform" class="invdoc">
       <div class="row"><span>Job</span><span>#${esc(j.number)} · ${esc(j.address)}</span></div>
-      <label for="e_acct" class="note">Contractor</label><select id="e_acct" style="font:600 16px var(--body);padding:10px;border:2px solid var(--line);border-radius:8px;width:100%;margin-bottom:8px">${opts}</select>
-      ${fld("e_ful","Date of fulfillment (leave blank if not done)",j.fulfilled,"date")}
-      ${fld("e_num","Invoice number",inv.numbers?inv.numbers[0]:"")}
-      ${fld("e_tot","Invoice amount ($) — leave blank for no invoice yet",inv.total,"number",'step="0.01" min="0" inputmode="decimal"')}
-      ${fld("e_date","Invoice sent date",inv.date,"date")}
-      ${fld("e_paid","Amount paid so far ($)",inv.paid,"number",'step="0.01" min="0" inputmode="decimal"')}
-      ${fld("e_pdate","Date paid in full",inv.paidDate,"date")}
-      <button class="btn primary" type="submit" id="editgo">Save</button>
+      <label for="sq" class="note">EagleView squares (from the QuickSquares report)</label>
+      <input id="sq" type="number" step="0.01" min="0.1" inputmode="decimal" required style="font:600 18px var(--body);padding:10px;border:2px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)">
+      <label for="wash" class="note">Roof wash</label>
+      <select id="wash" style="font:500 15px var(--body);padding:8px;border:2px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)">
+        <option value="auto">As picked on the assignment form</option>
+        <option value="gdrr">We wash it (per square)</option>
+        <option value="contractor">Contractor washes it</option>
+        <option value="none">No wash</option>
+      </select>
+      <label for="tune" class="note">Roof tune-up</label>
+      <select id="tune" style="font:500 15px var(--body);padding:8px;border:2px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)">
+        <option value="auto">As picked on the assignment form</option>
+        <option value="standard">We do it: Standard (up to 1/2 bundle)</option>
+        <option value="heavy">We do it: Heavy (up to 1 bundle)</option>
+        <option value="contractor">Contractor does it</option>
+        <option value="none">No tune-up</option>
+      </select>
+      <div class="row"><span>Profit margin</span><span>Begins at 50%</span></div>
+      <button class="btn primary" type="submit" id="billgo">Create estimate in JobNimbus</button>
     </form>
-    <p class="note">The warranty unlocks for the contractor once the amount paid equals the invoice amount.</p>`);
-  $("editform").addEventListener("submit", async e=>{
+    <p class="note">The estimate goes on this job addressed to the contractor: Peak 301 at the partner rate, plus a wash line and a tune-up line when we're doing them. The office gets an approval task and email. When they sign, the job moves to Scheduled. When it is marked Job Completed, the invoice (due 7 days after completion) is created automatically.</p>`);
+  const sq = $("sq");
+  sq.focus();
+  $("billform").addEventListener("submit", async e=>{
     e.preventDefault();
-    const go=$("editgo"); go.disabled=true; go.textContent="Saving…";
-    const tot=$("e_tot").value;
-    const body={ id:j.jnid, account:$("e_acct").value, fulfilled:$("e_ful").value||null,
-      invoice: tot==="" ? null : { number:$("e_num").value, total:+tot, paid:+($("e_paid").value||0), date:$("e_date").value||null, paidDate:$("e_pdate").value||null } };
+    const go=$("billgo"); go.disabled=true; go.textContent="Creating…";
     try{
-      const res = await fetch("/api/portal/update",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+session.token},body:JSON.stringify(body)});
+      const res = await fetch("/api/portal/billing",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+session.token},body:JSON.stringify({job:j.jnid,squares:+sq.value,wash:$("wash").value,tuneup:$("tune").value})});
       const b = await res.json();
-      if(!res.ok) throw new Error(b.error||"Could not save.");
-      closeModal(); toast("Saved."); load();
-    }catch(err){ toast(err.message); go.disabled=false; go.textContent="Save"; }
+      if(!res.ok) throw new Error(b.error||"Could not create them.");
+      closeModal(); toast(`Created estimate #${b.estimate.number??""} for ${money(b.price)}. The office has the send-for-signature task.`); load();
+    }catch(err){ toast(err.message); go.disabled=false; go.textContent="Create estimate in JobNimbus"; }
   });
 }
 
@@ -589,18 +822,20 @@ async function downloadWarranty(j, btn){
 $("rows").addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
   if (b.dataset.war != null) downloadWarranty(viewJobs[+b.dataset.war], b);
-  if (b.dataset.det != null) detailsModal(viewJobs[+b.dataset.det]);
-  if (b.dataset.edit != null) editModal(viewJobs[+b.dataset.edit]);
+  if (b.dataset.photos != null) photoModal(viewJobs[+b.dataset.photos]);
+  if (b.dataset.pdf != null){ const j = viewJobs[+b.dataset.pdf]; openFile(j, j.files.invoices[0], b); }
   if (b.dataset.pay != null) payModal(viewJobs[+b.dataset.pay]);
+  if (b.dataset.bill != null) billModal(viewJobs[+b.dataset.bill]);
 });
 
 $("invrows").addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.ipdf != null){ const j = invJobs[+b.dataset.ipdf]; openFile(j, j.files.invoices[0], b); }
   if (b.dataset.ipay != null) payModal(invJobs[+b.dataset.ipay]);
 });
 
 const saved = restore();
-if (saved && saved.token){ session = saved; if (new URLSearchParams(location.search).get("next") === "submit") location.replace("/login.html"); else startApp(); }
+if (saved && saved.token){ session = saved; afterSignIn(); }
 })();
 </script>
 </body>

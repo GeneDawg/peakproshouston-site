@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>Peak 301 Pros TX — Submit an Assignment</title>
-<meta name="description" content="Approved Peak 301 Pros TX partners submit roof rejuvenation assignments here.">
+<title>Peak 301 Pros Houston — Submit an Assignment</title>
+<meta name="description" content="Approved Peak 301 Pros Houston partners submit roof rejuvenation assignments here.">
 <link rel="icon" href="/assets/brand/peak301-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -99,7 +99,7 @@
 <!-- NAV -->
 <nav class="nav">
   <div class="nav-inner">
-    <a href="/partners/" class="nav-logo"><img src="/assets/brand/peak301pros-logo.png" alt="Peak 301 Pros TX"><span class="tag">Partner Portal</span></a>
+    <a href="/partners/" class="nav-logo"><img src="/assets/brand/peak301pros-logo.png" alt="Peak 301 Pros Houston"><span class="tag">Partner Portal</span></a>
     <a href="/partners/" class="nav-back" style="margin-left:auto;">&larr; My Dashboard</a>
   </div>
 </nav>
@@ -138,14 +138,14 @@
   <div class="page-header">
     <div class="page-tag">Partner portal · New job</div>
     <h1 class="page-title">Submit a job assignment</h1>
-    <p class="page-sub">Submit a roof rejuvenation job to Peak 301 Pros TX. You will be contacted within 1 business day to confirm scheduling.</p>
+    <p class="page-sub">Submit a roof rejuvenation job to Peak 301 Pros Houston. You will be contacted within 1 business day to confirm scheduling.</p>
     <p class="page-sub" id="signed-in-bar" style="margin-top:.75rem;font-size:.9rem;">Signed in as <b id="signed-in-name"></b> &middot; <a href="/partners/">My Dashboard</a> &middot; <a href="#" id="sign-out">Sign out</a></p>
   </div>
 
   <div class="portal-wrap">
     <div class="portal-box">
       <div class="success-box" id="success-box">
-        ✓ Assignment submitted successfully. Peak 301 Pros TX will contact you within 1 business day to confirm scheduling. Your invoice is issued at your agreed partner rate when the job is completed. The Peak 301 warranty unlocks in your dashboard as soon as the invoice is paid.
+        ✓ Assignment submitted successfully. Peak 301 Pros Houston will contact you within 1 business day to confirm scheduling. Your invoice is issued at your agreed partner rate when the job is completed. The Peak 301 warranty unlocks in your dashboard as soon as the invoice is paid.
       </div>
 
       <form name="PeakProsTX-Assignment" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" id="assignment-form">
@@ -196,6 +196,18 @@
               <label>Homeowner Phone *</label>
               <input type="tel" name="homeowner_phone" required placeholder="(555) 000-0000">
             </div>
+            <div class="form-group">
+              <label>Homeowner Email *</label>
+              <input type="email" name="homeowner_email" required placeholder="homeowner@email.com">
+            </div>
+          </div>
+          <div class="form-group" style="margin-top:1rem;">
+            <label style="display:flex;gap:.65rem;align-items:flex-start;font-weight:400;font-size:.9rem;line-height:1.45;cursor:pointer;">
+              <input type="checkbox" name="homeowner_text_consent" value="Yes" required style="margin-top:.2rem;flex:0 0 auto;width:auto;">
+              <span>I confirm the homeowner has agreed to receive text messages and email from the Peak 301 application team about this job. The purpose is to keep everyone informed about scheduling, arrival and completion times, and any unforeseen delays. Messages are limited to job updates. Message and data rates may apply. The homeowner can reply STOP at any time to opt out. *</span>
+            </label>
+            <input type="hidden" name="consent_version" value="2026-12-04-v1">
+            <input type="hidden" name="consent_timestamp" id="consent-timestamp" value="">
           </div>
         </div>
 
@@ -264,6 +276,26 @@
           </div>
 
           <div class="form-group">
+            <label>Does the roof need a wash before Peak 301? *</label>
+            <div class="grid-3" style="margin-top:0.5rem;">
+              <label class="radio-card"><input type="radio" name="roof_wash" value="Yes — Peak 301 Pros washes the roof" required><span class="radio-label">Yes — Peak 301 Pros Washes It</span></label>
+              <label class="radio-card"><input type="radio" name="roof_wash" value="Contractor will wash the roof"><span class="radio-label">We'll Wash It Ourselves</span></label>
+              <label class="radio-card"><input type="radio" name="roof_wash" value="No wash needed"><span class="radio-label">No Wash Needed</span></label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Roof tune-up (shingle repairs, pipe boots, sealant) *</label>
+            <div class="grid-2" style="margin-top:0.5rem;">
+              <label class="radio-card"><input type="radio" name="tune_up" value="Peak 301 Pros — Standard tune-up (up to 1/2 bundle)" required><span class="radio-label">Peak 301 Pros — Standard (up to ½ bundle)</span></label>
+              <label class="radio-card"><input type="radio" name="tune_up" value="Peak 301 Pros — Heavy tune-up (up to 1 bundle)"><span class="radio-label">Peak 301 Pros — Heavy (up to 1 bundle)</span></label>
+              <label class="radio-card"><input type="radio" name="tune_up" value="Contractor will do the tune-up"><span class="radio-label">We'll Do the Tune-Up</span></label>
+              <label class="radio-card"><input type="radio" name="tune_up" value="No tune-up needed"><span class="radio-label">No Tune-Up Needed</span></label>
+            </div>
+            <p class="submit-note" style="margin-top:0.5rem;">Tune-ups include pipe boot replacement. Needs more than 1 bundle of shingles? Choose Heavy and describe it in the notes; we'll call you about repair options.</p>
+          </div>
+
+          <div class="form-group">
             <label>Requested Service Date</label>
             <input type="date" name="service_date">
           </div>
@@ -282,7 +314,7 @@
 </div>
 
 <footer>
-  © 2026 Peak 301 Pros TX · Powered by Peak 301® · Approved partner access only<br>
+  © 2026 Peak 301 Pros Houston · Powered by Peak 301® · Approved partner access only<br>
   <span>404-323-1869 · info@peakprosusa.com</span>
 </footer>
 
@@ -301,11 +333,13 @@
   }
 
   function showPortal(s) {
+    // Partners accept the partner agreement in the dashboard before the job form opens.
+    if (s.role === 'partner' && !(s.agreement && s.agreement.accepted)) { location.replace('/partners/?next=submit'); return; }
     document.getElementById('login-screen').style.display = 'none';
     document.getElementById('portal').style.display = 'block';
     document.getElementById('partner-token').value = s.token;
     const acct = (s.accounts || [])[0];
-    const name = s.role === 'admin' ? 'Peak Pros TX admin' : (acct ? acct.name : 'partner');
+    const name = s.role === 'admin' ? 'Houston office' : (acct ? acct.name : 'partner');
     document.getElementById('signed-in-name').textContent = name;
     const company = document.querySelector('input[name="company"]');
     if (s.role === 'partner' && acct && company) { company.value = acct.name; company.readOnly = true; company.style.opacity = '.8'; }
@@ -356,6 +390,7 @@
       return;
     }
     document.getElementById('partner-token').value = s.token;
+    document.getElementById('consent-timestamp').value = new Date().toISOString();
   });
 
   // The form lives inside the partner portal: anyone not signed in goes to the portal sign-in,

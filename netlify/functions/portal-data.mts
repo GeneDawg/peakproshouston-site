@@ -1,14 +1,17 @@
 import type { Config } from "@netlify/functions";
-import { allowedAccounts, handleError, json, readSession } from "../lib/portal.mts";
-import { allJobs, toPortalJob, visibleJobs } from "../lib/jobs.mts";
+import { allowedAccounts, handleError, json, loadJobs, readSession } from "../lib/portal.mts";
+import { requireAgreement } from "../lib/agreement.mts";
+import { rewardsPayload } from "../lib/rewards.mts";
 
-// GET -> the jobs this session may see. Contractors see only their own; admin sees everything.
+// GET ?account=<key|all> -> the jobs, invoices and warranty status this session may see.
 export default async (req: Request) => {
   try {
     const session = readSession(req);
-    const accts = allowedAccounts(session, "all");
-    const jobs = visibleJobs(await allJobs(), session, accts).map(toPortalJob);
-    return json({ updated: new Date().toISOString(), jobs });
+    await requireAgreement(session);
+    const requested = new URL(req.url).searchParams.get("account");
+    const accts = allowedAccounts(session, requested);
+    const { jobs } = await loadJobs(accts, !new URL(req.url).searchParams.get("lite"));
+    return json({ updated: new Date().toISOString(), jobs, rewards: rewardsPayload(jobs, accts.map((a) => a.key)) });
   } catch (e) {
     return handleError(e);
   }
