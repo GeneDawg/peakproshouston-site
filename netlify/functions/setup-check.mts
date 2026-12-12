@@ -3,7 +3,7 @@ import { jn, jnAll } from "../lib/portal.mts";
 import { SITE } from "../lib/site.mts";
 
 // Setup check for the Houston (RooferCraft) automation. Read-only: changes nothing in JobNimbus.
-// The public response is only "ok" / "not ok". Details (which settings are present — never their values —
+// TEMPORARY setup aid. Details (which settings are present — never their values —
 // whether the workflow exists, and the JobNimbus team members' names and user ids) go to the function log,
 // which only people with access to this Netlify site can see.
 const NAMES = [
@@ -42,7 +42,8 @@ export default async () => {
     out.error = String(e.message || e).slice(0, 300);
   }
   console.log("HOUSTON SETUP CHECK", JSON.stringify(out));
-  return new Response(ok ? "ok - details are in the Netlify function log" : "not ok - see the Netlify function log", { status: ok ? 200 : 500 });
+  // Temporary: the report (no secret values) is returned so setup can be finished; this endpoint is removed afterwards.
+  return new Response(JSON.stringify({ ok, ...out }, null, 2), { status: 200, headers: { "content-type": "application/json", "cache-control": "no-store", "x-robots-tag": "noindex" } });
 };
 
 export const config: Config = { path: "/api/setup-check", method: "GET" };
