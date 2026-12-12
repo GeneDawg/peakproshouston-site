@@ -24,7 +24,14 @@ export default async () => {
     } catch (e: any) { probes[base] = "unreachable"; }
   }
   out.jobnimbusAddressCheck = probes;
-  out.keyLooksLike = key.startsWith("eyJ") ? "new-style key (long token)" : key ? "legacy key (short)" : "missing";
+  const trimmed = key.trim();
+  out.keyShape = {
+    length: key.length,
+    hasSpacesOrLineBreaks: trimmed !== key || /\s/.test(trimmed),
+    looksLikeFullNewKey: trimmed.startsWith("eyJ") && trimmed.split(".").length === 3,
+    looksLikeKeyIdNotKey: /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(trimmed),
+    looksLikeLegacy16: /^[a-z0-9]{16}$/i.test(trimmed),
+  };
   try {
     const users = new Map<string, string>();
     const add = (id: any, name: any) => { if (id && typeof id === "string") users.set(id, String(name || users.get(id) || "")); };
