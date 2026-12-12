@@ -7,7 +7,7 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
 import { SITE } from "./site.mts";
 
-const JN_BASE = "https://app.jobnimbus.com/api1";
+const JN_BASE = (Netlify.env.get("JOBNIMBUS_API_BASE") || "https://app.jobnimbus.com/api1").replace(/\/+$/, "");
 const SESSION_HOURS = 12;
 
 export type Account = { key: string; name: string; prefix: string; contact?: string; code: string; sources?: string[]; contactNames?: string[]; emailDomains?: string[]; contactId?: string; estimateTemplateId?: string; invoiceTemplateId?: string; service?: "peak" | "full" };

@@ -10,7 +10,7 @@ import { accounts, env, fillContactIds, HttpError, type Account } from "./portal
 import { laborPerSq, ownersOf, SITE, USERS } from "./site.mts";
 import { notifyCrew } from "./notify.mts";
 
-const JN_BASE = "https://app.jobnimbus.com/api1";
+const JN_BASE = (Netlify.env.get("JOBNIMBUS_API_BASE") || "https://app.jobnimbus.com/api1").replace(/\/+$/, "");
 const salesRep = () => (USERS.admin ? { sales_rep: USERS.admin } : {});
 
 export type Assignment = Record<string, string | undefined>;

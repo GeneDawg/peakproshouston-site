@@ -8,7 +8,7 @@ import { notifyCrew, notifyStaff } from "./notify.mts";
 import { laborPerSq, ownersOf, USERS } from "./site.mts";
 import { accounts, env, fillContactIds, HttpError, jn, jnAll, peakSquares, type Account } from "./portal.mts";
 
-const JN_BASE = "https://app.jobnimbus.com/api1";
+const JN_BASE = (Netlify.env.get("JOBNIMBUS_API_BASE") || "https://app.jobnimbus.com/api1").replace(/\/+$/, "");
 // Price list item "Peak 301 Roof Rejuvenation": $85/SQ, one line. (Legacy item split it $65 material + $20 labor.)
 // The contractor sees ONE line: "Peak 301 Rejuvenation", $85/SQ. Labor and crew pay never appear on estimates or invoices.
 const PRODUCT_NAME = "Peak 301 Roof Rejuvenation"; // price list: Material, SQ, $85

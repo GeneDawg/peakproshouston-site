@@ -14,6 +14,17 @@ const NAMES = [
 export default async () => {
   const out: Record<string, unknown> = { settingsPresent: Object.fromEntries(NAMES.map((n) => [n, !!Netlify.env.get(n)])) };
   let ok = true;
+  // Which JobNimbus address accepts this key? New-style keys (API Key Management) may need the newer host.
+  const key = Netlify.env.get("JOBNIMBUS_API_KEY") || "";
+  const probes: Record<string, number | string> = {};
+  for (const base of ["https://app.jobnimbus.com/api1", "https://api.jobnimbus.com/api1", "https://api.jobnimbus.com", "https://api.jobnimbus.com/v1"]) {
+    try {
+      const r = await fetch(`${base}/jobs?size=1`, { headers: { Authorization: `Bearer ${key}`, Accept: "application/json" } });
+      probes[base] = r.status;
+    } catch (e: any) { probes[base] = "unreachable"; }
+  }
+  out.jobnimbusAddressCheck = probes;
+  out.keyLooksLike = key.startsWith("eyJ") ? "new-style key (long token)" : key ? "legacy key (short)" : "missing";
   try {
     const users = new Map<string, string>();
     const add = (id: any, name: any) => { if (id && typeof id === "string") users.set(id, String(name || users.get(id) || "")); };
